@@ -25,7 +25,7 @@ Se usaron las tecnologías de Flutter, Dart y diferentes providers para gestiona
 
 8. Revisar el archivo de "pubspec.yaml" para verificar las versiones de Flutter y las dependencias utilizadas en el proyecto. Se recomienda utilizar una versión de Flutter compatible con la computadora o laptop para evitar errores durante la compilación.
 
-9. Conectar un dispositivo celular Android 13 o alguna versión mayor a la computadora.
+9. Conectar un dispositivo celular a la computadora. El dispositivo debe ser Android 13 o alguna versión mayor.
 
 10. Ejecutar la aplicación utilizando el siguiente comando en la terminal: "flutter run"
 
